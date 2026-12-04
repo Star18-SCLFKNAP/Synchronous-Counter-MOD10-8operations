@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It works synchronously in MOD10, counting up and down depending on the operating mode selected at the beginning.
 
 ## How to test
 
-Explain how to use your project
+A binary signal from 0 to 7 is input to perform its operations, and an additional clock signal is used to power the flip-flops so they can be displayed.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+LED display
